@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+*.log
+.env
+.railway/
+.venv/
+.GenAI_SampleConversations
